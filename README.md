@@ -9,11 +9,14 @@ Open to 3–6 month engineering internships (available immediately).
 
 **3 merged** · all accepted with 0 revision rounds.
 
-| Repository | PR | What changed |
-| :--- | :--- | :--- |
-| [NVlabs/nanolize](https://github.com/NVlabs/nanolize) | [#125](https://github.com/NVlabs/nanolize/pull/125) | Prevented `OperationCancelled` from re-raising during `except`/`finally` unwinding and subprocess cleanup, fixing orphan/FD leaks and preserving cancel-time cleanup & usage records (`+282/-37`) |
-| [inclusionAI/AntOmniEvo](https://github.com/inclusionAI/AntOmniEvo) | [#70](https://github.com/inclusionAI/AntOmniEvo/pull/70) | Enforced hard constraints before Pareto selection, adaptive binning, and reflection acceptance in MAP-Elites (`+361/-30`) |
-| [NVlabs/nanolize](https://github.com/NVlabs/nanolize) | [#113](https://github.com/NVlabs/nanolize/pull/113) | Fixed AST static-import and self-check false negatives on bare annotations and `TYPE_CHECKING` blocks (`+238/-10`) |
+### [NVlabs/nanolize](https://github.com/NVlabs/nanolize) (2 merged)
+
+- [#125](https://github.com/NVlabs/nanolize/pull/125) — Prevented `OperationCancelled` from re-raising during `except`/`finally` unwinding and subprocess cleanup, fixing orphan/FD leaks and preserving cancel-time cleanup & usage records (`+282/-37`)
+- [#113](https://github.com/NVlabs/nanolize/pull/113) — Fixed AST static-import and self-check false negatives on bare annotations and `TYPE_CHECKING` blocks (`+238/-10`)
+
+### [inclusionAI/AntOmniEvo](https://github.com/inclusionAI/AntOmniEvo) (1 merged)
+
+- [#70](https://github.com/inclusionAI/AntOmniEvo/pull/70) — Enforced hard constraints before Pareto selection, adaptive binning, and reflection acceptance in MAP-Elites (`+361/-30`)
 
 ## Technical Focus
 
